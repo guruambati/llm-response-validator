@@ -58,9 +58,6 @@ graph TD
 ```
 llm-response-validator/
 ├── .github/workflows/ci.yml     # GitHub Actions — runs on every push/PR
-├── docs/
-│   ├── interview-notes.md       # Interview prep: what I built and why
-│   └── resume-bullets.md        # Resume-ready bullets for this project
 ├── src/validator/
 │   ├── __init__.py
 │   ├── core.py                  # LLMResponse dataclass + LLMResponseValidator
@@ -152,17 +149,6 @@ tests/test_performance.py::TestPerformance::test_latency_within_threshold    PAS
 ```
 
 ---
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
----
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
-
 ---
 
 ## Tech Stack
